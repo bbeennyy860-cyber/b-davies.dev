@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0
+
+- Added About and Research pages, a four-print photography gallery with full-frame views, and homepage navigation to the new pages.
+
 ## 0.2.0
 
 - Searchable project prints, record sleeves, research notes and case studies with reduced-motion support.
