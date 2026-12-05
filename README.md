@@ -12,7 +12,8 @@ Open http://localhost:8080. No build or dependencies are needed to serve the com
 
 ## Structure
 
-- `index.html`: selected work and background
+- `index.html`: searchable print wall, record sleeves and research notes. `/#prints/project/aeolus` and `/#prints/project/trialmark` link directly to case studies.
+- `assets/prints/`: project illustrations, gallery behaviour, calibration report and fault replay. Large media are separate from the homepage so visitors need not download a film to read a card.
 - `project.html`: Morphogen project note
 - `demo.html`, `morphogen/`: interactive playground
 - `style.css`, `app.js`, `assets/`: design and interactions

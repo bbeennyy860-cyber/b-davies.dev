@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- Searchable project prints, record sleeves, research notes and case studies with reduced-motion support.
+- AEOLUS fault replay and Trialmark calibration explorer with downloadable report.
+- On-demand, fingerprinted media; existing CV, playground and project paths preserved.
+
 ## 0.1.1
 
 - Replaced the role-specific PDF at `/cv/latest.pdf` with the general CV without changing its address.
